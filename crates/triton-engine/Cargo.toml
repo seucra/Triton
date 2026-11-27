@@ -1,0 +1,50 @@
+[package]
+name = "triton-engine"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+triton-core = { path = "../triton-core" }
+thiserror.workspace = true
+ignore.workspace = true
+rayon.workspace = true
+rusqlite.workspace = true
+uuid.workspace = true
+xxhash-rust.workspace = true
+blake3.workspace = true
+serde.workspace = true
+image.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+criterion.workspace = true
+
+[[bench]]
+name = "scanner_benchmarks"
+harness = false
+
+[[bench]]
+name = "identity_benchmarks"
+harness = false
+
+[[bench]]
+name = "duplicate_benchmarks"
+harness = false
+
+[[bench]]
+name = "incremental_benchmarks"
+harness = false
+
+[[bench]]
+name = "query_benchmarks"
+harness = false
+
+[[bench]]
+name = "semantic_benchmarks"
+harness = false
+
+[[bench]]
+name = "similarity_benchmarks"
+harness = false
